@@ -1,0 +1,6 @@
+E-mail do app: Senha (não aparece): 
+Pasta dos vídeos [Enter = Downloads]: Nome do paciente (Enter = só biblioteca): Falhou o envio de Gato-camelo em quatro apoios: Bucket not found
+Falhou o envio de Ondulação com corda naval: Bucket not found
+Falhou o envio de Alongamento borboleta: Bucket not found
+Falhou o envio de Marcha rápida no lugar: Bucket not found
+Falhou o envio de Caminhada na esteira: Bucket not found
